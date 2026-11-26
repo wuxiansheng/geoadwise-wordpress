@@ -1,0 +1,602 @@
+.geo-admin-bar-node .geo-admin-bar-icon {
+    font-size: 16px;
+    margin-right: 4px;
+}
+
+.geo-admin-bar-node .geo-admin-bar-text {
+    font-weight: 600;
+}
+
+.geo-dashboard {
+    max-width: 1200px;
+    margin: 20px 0;
+}
+
+.geo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.geo-header h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #1f2937;
+}
+
+.geo-header-info {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.plan-badge {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.plan-badge.free {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.plan-badge.pro {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.plan-badge.enterprise {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.expires-info {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.geo-promotion-banner {
+    display: flex;
+    gap: 20px;
+    padding: 24px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    color: white;
+    margin-bottom: 32px;
+}
+
+.geo-promotion-banner.trial {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.geo-promotion-banner.weekend {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.promotion-icon {
+    font-size: 48px;
+}
+
+.promotion-content h3 {
+    margin: 0 0 8px 0;
+    font-size: 24px;
+}
+
+.promotion-content p {
+    margin: 0 0 16px 0;
+    opacity: 0.95;
+}
+
+.promotion-content .button {
+    background: white;
+    color: #764ba2;
+    border: none;
+}
+
+.geo-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 32px;
+}
+
+.geo-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.geo-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.card-icon {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.card-title {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+
+.card-value {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.card-footer {
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+.geo-actions {
+    display: flex;
+    gap: 12px;
+    padding: 20px 0;
+}
+
+.geo-quota-widget {
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.geo-quota-widget.normal {
+    border-left: 4px solid #22c55e;
+}
+
+.geo-quota-widget.medium {
+    border-left: 4px solid #f59e0b;
+}
+
+.geo-quota-widget.warning {
+    border-left: 4px solid #ef4444;
+}
+
+.geo-quota-unlimited {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    color: white;
+    border-radius: 8px;
+}
+
+.unlimited-icon {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.unlimited-text {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.quota-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.quota-icon {
+    font-size: 20px;
+}
+
+.quota-label {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.quota-info {
+    margin-left: auto;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.quota-progress {
+    margin-bottom: 12px;
+}
+
+.quota-bar {
+    height: 8px;
+    background: #e5e7eb;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.quota-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #22c55e 0%, #3b82f6 100%);
+    border-radius: 4px;
+    transition: width 0.5s ease;
+}
+
+.geo-quota-widget.warning .quota-fill {
+    background: linear-gradient(90deg, #f59e0b 0%, #ef4444 100%);
+}
+
+.quota-footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.geo-stats-widget {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 12px;
+    background: #f9fafb;
+    border-radius: 6px;
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1f2937;
+    line-height: 1.2;
+}
+
+.stat-label {
+    font-size: 12px;
+    color: #6b7280;
+    margin-top: 4px;
+}
+
+.geo-widget-footer {
+    text-align: center;
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.geo-widget-footer a {
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+.geo-quick-analyze-box {
+    text-align: center;
+    padding: 16px;
+    background: #f9fafb;
+    border-radius: 8px;
+}
+
+.geo-quick-analyze-box .description {
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 12px;
+}
+
+.geo-quick-analyze-box #geo-analyze-post {
+    width: 100%;
+    justify-content: center;
+}
+
+.geo-analyze-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+    color: #6b7280;
+}
+
+.geo-analyze-status .spinner {
+    margin: 0;
+}
+
+.geo-history {
+    max-width: 1200px;
+    margin: 20px 0;
+}
+
+.geo-history .tablenav {
+    margin-bottom: 20px;
+}
+
+.score-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.score-badge.excellent {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.score-badge.good {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.score-badge.fair {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.geo-settings-page {
+    max-width: 900px;
+    margin: 20px 0;
+}
+
+.geo-settings-section {
+    display: none;
+    margin-top: 20px;
+}
+
+.geo-settings-section.geo-section-active {
+    display: block;
+}
+
+.geo-settings-footer {
+    margin-top: 40px;
+    padding: 24px;
+    background: #f9fafb;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.geo-settings-footer h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+}
+
+.geo-settings-footer p {
+    margin: 0 0 8px 0;
+    color: #6b7280;
+}
+
+.geo-settings-footer a {
+    color: #3b82f6;
+}
+
+.plugin-version {
+    font-size: 12px;
+    color: #9ca3af;
+    margin-top: 8px;
+}
+
+.license-valid {
+    color: #22c55e;
+    font-weight: 600;
+}
+
+.license-invalid {
+    color: #ef4444;
+}
+
+.geo-upgrade-page {
+    max-width: 1200px;
+    margin: 20px 0;
+}
+
+.current-plan-info {
+    margin-bottom: 32px;
+}
+
+.current-plan-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    background: #f0fdf4;
+    border: 2px solid #22c55e;
+    border-radius: 12px;
+}
+
+.plan-icon {
+    font-size: 48px;
+}
+
+.plan-details h4 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+}
+
+.plan-details p {
+    margin: 0;
+    color: #6b7280;
+}
+
+.plan-actions {
+    margin-left: auto;
+    display: flex;
+    gap: 8px;
+}
+
+.geo-pricing-table {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin: 40px 0;
+}
+
+.plan-card {
+    position: relative;
+    padding: 32px 24px;
+    background: white;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.plan-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+.plan-card.active {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.2);
+}
+
+.plan-card.pro {
+    border-color: #3b82f6;
+}
+
+.plan-card.enterprise {
+    border-color: #f59e0b;
+}
+
+.current-badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 6px 16px;
+    background: #3b82f6;
+    color: white;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.plan-name {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1f2937;
+    margin: 0 0 16px 0;
+}
+
+.plan-price {
+    margin-bottom: 24px;
+}
+
+.plan-price .currency {
+    font-size: 24px;
+    color: #6b7280;
+}
+
+.plan-price .amount {
+    font-size: 48px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.plan-price .period {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.plan-save {
+    font-size: 14px;
+    color: #22c55e;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.plan-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px 0;
+    text-align: left;
+}
+
+.plan-features li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.plan-features li.excluded {
+    color: #9ca3af;
+    text-decoration: line-through;
+}
+
+.plan-features li.included .check-icon {
+    color: #22c55e;
+}
+
+.plan-features li.excluded .check-icon {
+    color: #9ca3af;
+}
+
+.feature-desc {
+    display: block;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-top: 2px;
+}
+
+.plan-card .button {
+    width: 100%;
+    padding: 12px;
+}
+
+.geo-faq {
+    max-width: 800px;
+    margin: 40px auto;
+}
+
+.faq-item {
+    margin-bottom: 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.faq-question {
+    padding: 16px;
+    background: #f9fafb;
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.faq-answer {
+    padding: 16px;
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .geo-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+    
+    .geo-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .current-plan-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .plan-actions {
+        margin-left: 0;
+        margin-top: 16px;
+    }
+    
+    .geo-pricing-table {
+        grid-template-columns: 1fr;
+    }
+}

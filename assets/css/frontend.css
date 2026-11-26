@@ -1,0 +1,283 @@
+.geo-analysis-result {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 24px;
+    margin: 20px 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.geo-header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.geo-score-circle {
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+}
+
+.score-chart {
+    width: 100%;
+    height: 100%;
+}
+
+.score-bg {
+    fill: none;
+    stroke: #e5e7eb;
+    stroke-width: 3;
+}
+
+.score-fill {
+    transition: stroke-dasharray 1s ease-out;
+}
+
+.score-chart text {
+    font-size: 14px;
+    font-weight: 600;
+    fill: currentColor;
+}
+
+.geo-title h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    color: #1f2937;
+}
+
+.score-label {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.score-label.excellent {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.score-label.good {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.score-label.fair {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.score-label.poor {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.geo-dimension-scores {
+    margin-bottom: 24px;
+}
+
+.geo-dimension-scores h4 {
+    margin: 0 0 16px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.scores-grid {
+    display: grid;
+    gap: 12px;
+}
+
+.score-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dimension-name {
+    min-width: 80px;
+    font-size: 14px;
+    color: #4b5563;
+}
+
+.score-bar {
+    flex: 1;
+    height: 8px;
+    background: #f3f4f6;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.score-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #22c55e 0%, #3b82f6 100%);
+    border-radius: 4px;
+    transition: width 1s ease-out;
+}
+
+.score-value {
+    min-width: 40px;
+    text-align: right;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.geo-suggestions {
+    margin-bottom: 20px;
+}
+
+.geo-suggestions h4 {
+    margin: 0 0 16px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.suggestion-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.suggestion-item {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    background: #f9fafb;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.suggestion-number {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    background: #3b82f6;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.suggestion-text {
+    flex: 1;
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.5;
+}
+
+.geo-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+    border-top: 1px solid #e5e7eb;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.geo-footer .timestamp {
+    color: #9ca3af;
+}
+
+.geo-footer .reanalyze-link {
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+.geo-footer .reanalyze-link:hover {
+    text-decoration: underline;
+}
+
+.geo-analysis-placeholder {
+    text-align: center;
+    padding: 40px 20px;
+    background: #f9fafb;
+    border: 2px dashed #d1d5db;
+    border-radius: 8px;
+    color: #6b7280;
+}
+
+.geo-upgrade-notice {
+    display: flex;
+    gap: 16px;
+    padding: 20px;
+    background: #fef3c7;
+    border: 1px solid #fcd34d;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.notice-icon {
+    font-size: 32px;
+}
+
+.notice-content h4 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    color: #92400e;
+}
+
+.notice-content p {
+    margin: 0 0 12px 0;
+    color: #92400e;
+}
+
+.notice-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.geo-quota-block {
+    text-align: center;
+    padding: 40px 20px;
+    background: #fff;
+    border-radius: 8px;
+}
+
+.quota-exceeded-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.quota-exceeded-content h3 {
+    margin: 0 0 12px 0;
+    font-size: 20px;
+    color: #1f2937;
+}
+
+.quota-exceeded-content p {
+    margin: 0 0 16px 0;
+    color: #6b7280;
+}
+
+.quota-actions {
+    margin-top: 24px;
+}
+
+@media (max-width: 768px) {
+    .geo-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .geo-upgrade-notice {
+        flex-direction: column;
+    }
+    
+    .notice-actions {
+        flex-direction: column;
+    }
+    
+    .notice-actions .button {
+        width: 100%;
+    }
+}
